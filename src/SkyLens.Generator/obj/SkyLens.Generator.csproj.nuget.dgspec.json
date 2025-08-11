@@ -1,0 +1,355 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Generator/SkyLens.Generator.csproj": {}
+  },
+  "projects": {
+    "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/SkyLens.Configuration.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/SkyLens.Configuration.csproj",
+        "projectName": "SkyLens.Configuration",
+        "projectPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/SkyLens.Configuration.csproj",
+        "packagesPath": "/home/runner/.nuget/packages/",
+        "outputPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/obj/",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "configFilePaths": [
+          "/home/runner/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "centralPackageVersions": {
+            "MetadataExtractor": "[2.8.0, )",
+            "Microsoft.Identity.Client": "[4.61.3, )",
+            "SixLabors.ImageSharp": "[3.1.2, )",
+            "Spectre.Console": "[0.49.1, )",
+            "System.CommandLine": "[2.0.0-beta4.22272.1, )"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.118/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Core/SkyLens.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Core/SkyLens.Core.csproj",
+        "projectName": "SkyLens.Core",
+        "projectPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Core/SkyLens.Core.csproj",
+        "packagesPath": "/home/runner/.nuget/packages/",
+        "outputPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Core/obj/",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "configFilePaths": [
+          "/home/runner/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "centralPackageVersions": {
+            "MetadataExtractor": "[2.8.0, )",
+            "Microsoft.Identity.Client": "[4.61.3, )",
+            "SixLabors.ImageSharp": "[3.1.2, )",
+            "Spectre.Console": "[0.49.1, )",
+            "System.CommandLine": "[2.0.0-beta4.22272.1, )"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.118/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Generator/SkyLens.Generator.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Generator/SkyLens.Generator.csproj",
+        "projectName": "SkyLens.Generator",
+        "projectPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Generator/SkyLens.Generator.csproj",
+        "packagesPath": "/home/runner/.nuget/packages/",
+        "outputPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Generator/obj/",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "configFilePaths": [
+          "/home/runner/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/SkyLens.Configuration.csproj": {
+                "projectPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/SkyLens.Configuration.csproj"
+              },
+              "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Core/SkyLens.Core.csproj": {
+                "projectPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Core/SkyLens.Core.csproj"
+              },
+              "/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/SkyLens.ImagePipeline.csproj": {
+                "projectPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/SkyLens.ImagePipeline.csproj"
+              },
+              "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Models/SkyLens.Models.csproj": {
+                "projectPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Models/SkyLens.Models.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Identity.Client": {
+              "target": "Package",
+              "version": "[4.61.3, )",
+              "versionCentrallyManaged": true
+            },
+            "Spectre.Console": {
+              "target": "Package",
+              "version": "[0.49.1, )",
+              "versionCentrallyManaged": true
+            },
+            "System.CommandLine": {
+              "target": "Package",
+              "version": "[2.0.0-beta4.22272.1, )",
+              "versionCentrallyManaged": true
+            }
+          },
+          "centralPackageVersions": {
+            "MetadataExtractor": "[2.8.0, )",
+            "Microsoft.Identity.Client": "[4.61.3, )",
+            "SixLabors.ImageSharp": "[3.1.2, )",
+            "Spectre.Console": "[0.49.1, )",
+            "System.CommandLine": "[2.0.0-beta4.22272.1, )"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.118/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/SkyLens.ImagePipeline.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/SkyLens.ImagePipeline.csproj",
+        "projectName": "SkyLens.ImagePipeline",
+        "projectPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/SkyLens.ImagePipeline.csproj",
+        "packagesPath": "/home/runner/.nuget/packages/",
+        "outputPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/obj/",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "configFilePaths": [
+          "/home/runner/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MetadataExtractor": {
+              "target": "Package",
+              "version": "[2.8.0, )",
+              "versionCentrallyManaged": true
+            },
+            "SixLabors.ImageSharp": {
+              "target": "Package",
+              "version": "[3.1.2, )",
+              "versionCentrallyManaged": true
+            }
+          },
+          "centralPackageVersions": {
+            "MetadataExtractor": "[2.8.0, )",
+            "Microsoft.Identity.Client": "[4.61.3, )",
+            "SixLabors.ImageSharp": "[3.1.2, )",
+            "Spectre.Console": "[0.49.1, )",
+            "System.CommandLine": "[2.0.0-beta4.22272.1, )"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.118/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Models/SkyLens.Models.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Models/SkyLens.Models.csproj",
+        "projectName": "SkyLens.Models",
+        "projectPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Models/SkyLens.Models.csproj",
+        "packagesPath": "/home/runner/.nuget/packages/",
+        "outputPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Models/obj/",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "configFilePaths": [
+          "/home/runner/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "centralPackageVersions": {
+            "MetadataExtractor": "[2.8.0, )",
+            "Microsoft.Identity.Client": "[4.61.3, )",
+            "SixLabors.ImageSharp": "[3.1.2, )",
+            "Spectre.Console": "[0.49.1, )",
+            "System.CommandLine": "[2.0.0-beta4.22272.1, )"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.118/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

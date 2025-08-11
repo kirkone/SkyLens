@@ -1,0 +1,13 @@
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/obj/Debug/net8.0/SkyLens.ImagePipeline.csproj.AssemblyReference.cache
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/obj/Debug/net8.0/SkyLens.ImagePipeline.GeneratedMSBuildEditorConfig.editorconfig
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/obj/Debug/net8.0/SkyLens.ImagePipeline.AssemblyInfoInputs.cache
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/obj/Debug/net8.0/SkyLens.ImagePipeline.AssemblyInfo.cs
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/obj/Debug/net8.0/SkyLens.ImagePipeline.csproj.CoreCompileInputs.cache
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/obj/Debug/net8.0/SkyLens.ImagePipeline.sourcelink.json
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/bin/Debug/net8.0/SkyLens.ImagePipeline.deps.json
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/bin/Debug/net8.0/SkyLens.ImagePipeline.dll
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/bin/Debug/net8.0/SkyLens.ImagePipeline.pdb
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/obj/Debug/net8.0/SkyLens.ImagePipeline.dll
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/obj/Debug/net8.0/refint/SkyLens.ImagePipeline.dll
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/obj/Debug/net8.0/SkyLens.ImagePipeline.pdb
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.ImagePipeline/obj/Debug/net8.0/ref/SkyLens.ImagePipeline.dll

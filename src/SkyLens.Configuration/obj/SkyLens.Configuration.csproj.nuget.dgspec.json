@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/SkyLens.Configuration.csproj": {}
+  },
+  "projects": {
+    "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/SkyLens.Configuration.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/SkyLens.Configuration.csproj",
+        "projectName": "SkyLens.Configuration",
+        "projectPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/SkyLens.Configuration.csproj",
+        "packagesPath": "/home/runner/.nuget/packages/",
+        "outputPath": "/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/obj/",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "configFilePaths": [
+          "/home/runner/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "centralPackageVersions": {
+            "MetadataExtractor": "[2.8.0, )",
+            "Microsoft.Identity.Client": "[4.61.3, )",
+            "SixLabors.ImageSharp": "[3.1.2, )",
+            "Spectre.Console": "[0.49.1, )",
+            "System.CommandLine": "[2.0.0-beta4.22272.1, )"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.118/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

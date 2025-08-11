@@ -1,0 +1,12 @@
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/bin/Debug/net8.0/SkyLens.Configuration.deps.json
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/bin/Debug/net8.0/SkyLens.Configuration.dll
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/bin/Debug/net8.0/SkyLens.Configuration.pdb
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/obj/Debug/net8.0/SkyLens.Configuration.GeneratedMSBuildEditorConfig.editorconfig
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/obj/Debug/net8.0/SkyLens.Configuration.AssemblyInfoInputs.cache
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/obj/Debug/net8.0/SkyLens.Configuration.AssemblyInfo.cs
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/obj/Debug/net8.0/SkyLens.Configuration.csproj.CoreCompileInputs.cache
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/obj/Debug/net8.0/SkyLens.Configuration.sourcelink.json
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/obj/Debug/net8.0/SkyLens.Configuration.dll
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/obj/Debug/net8.0/refint/SkyLens.Configuration.dll
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/obj/Debug/net8.0/SkyLens.Configuration.pdb
+/home/runner/work/SkyLens/SkyLens/src/SkyLens.Configuration/obj/Debug/net8.0/ref/SkyLens.Configuration.dll
